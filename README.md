@@ -11,3 +11,6 @@
     - import dataset HF, structure, classifcation empans (BIO vs empans), tokenisation subwords transformers, alignement caractère-subwords, plongement vectoriel contextuel (fenêtre glissante + aggréger vecteurs d'un empan), splits, boucle d'entraînement MLP.
 * TP 11: Finetuning de BERT pour faire la détection de mentions des personnages (ANTOINE)
 * TP 12: Interaction API LLMs modernes (PASCAL)
+
+## Bonus
+* Annotations par des petits LLMs locaux + adjudication + analyse erreurs ? 
